@@ -1,0 +1,45 @@
+{
+ "bundle": "RSI-REP-1",
+ "files": {
+  "ROWS.jsonl": {
+   "sha256": "e95b300db59b8647113cfb6522622ac8c339cad6a4a4484bd2535e8b27f0619f",
+   "bytes": 32747
+  },
+  "ANALYSIS.json": {
+   "sha256": "e6ab2d5db46ae42b9b82d5ab7be5179bbeeb025ce44410da440b2ba5380150aa",
+   "bytes": 1970
+  },
+  "SUMMARY.json": {
+   "sha256": "b1ad167bdd9b677a679bc0e5a13c1b758a85dab6fbf48b08cf7d0a67fdaa960e",
+   "bytes": 1122
+  },
+  "PREREGISTRATION.json": {
+   "sha256": "81fca844a284b5c027c28df845a3fc44b9cef217ff125e6b0433e36ef0c05030",
+   "bytes": 1370
+  },
+  "MANIFEST.json": {
+   "sha256": "fca7257acdda444981963ed75dd7e49dc1d92a39f9cb011b3dc7a67afc605437",
+   "bytes": 609
+  },
+  "SALTS.json": {
+   "sha256": "968885426d41c700a393b98dc0b9740bb3dfee8222207257d6b109bd368c99f2",
+   "bytes": 175
+  },
+  "MERKLE_ROOT.txt": {
+   "sha256": "8ed0d3924647a5400d839af1823fde8a89dc64af0478b19fe3a4ae99a3411d7a",
+   "bytes": 65
+  },
+  "verify_rsi_rep_offline.py": {
+   "sha256": "bec1102407966cdef710ebb3c9a01701b1dd0d75c2e2f4ad0963d74a41f28f83",
+   "bytes": 2806
+  },
+  "SALT_COMMITMENT.txt": {
+   "sha256": "c3ead3f3200bbc7a02d0b08b3d7a0c3a7901aac0df23c8eeb99101797e5e95c9",
+   "bytes": 65
+  }
+ },
+ "public_key_b64": "CoTRg/WINbEYsMhelZlHKi87hbolGG7k+mtqEsXGyfo=",
+ "fingerprint_sha256": "702150322e7803dbb251c04d3bc3dbeacb55787321749ad07e09a6e2c98cac3f",
+ "content_merkle_root": "2ea3d47cd0941b7ee17aa999333866866c16258d7d0d581de5c5fec6cb3238ff",
+ "signature_b64": "Kt611ZiVmAc44dbaGJgkVqRBC3PdUJBu/lUpuM9fFaEZKZRV+hsdYGJbO2Rp5wyWsrcCBs37lnYHcJCJQvLPCA=="
+}

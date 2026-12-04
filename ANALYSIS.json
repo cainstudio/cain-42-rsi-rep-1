@@ -1,0 +1,114 @@
+{
+ "schema": "cain42.rsi_rep.analysis.v1",
+ "study": "RSI-REP-1",
+ "generated_at": "2026-12-04T14:04:38.326957Z",
+ "cells": {
+  "12|PAIR_RANDOM": {
+   "mean": 0.6
+  },
+  "12|PAIR_DEV": {
+   "mean": 0.55
+  },
+  "12|CHUNK_RANDOM": {
+   "mean": 1.4
+  },
+  "12|CHUNK_DEV": {
+   "mean": 1.1
+  },
+  "12|MIXED_DEV": {
+   "mean": 0.6
+  },
+  "12|ORACLE": {
+   "mean": 7.05
+  },
+  "24|PAIR_RANDOM": {
+   "mean": 6.25
+  },
+  "24|PAIR_DEV": {
+   "mean": 6.75
+  },
+  "24|CHUNK_RANDOM": {
+   "mean": 3.35
+  },
+  "24|CHUNK_DEV": {
+   "mean": 3.8
+  },
+  "24|MIXED_DEV": {
+   "mean": 3.9
+  },
+  "24|ORACLE": {
+   "mean": 19.7
+  },
+  "36|PAIR_RANDOM": {
+   "mean": 17.3
+  },
+  "36|PAIR_DEV": {
+   "mean": 17.6
+  },
+  "36|CHUNK_RANDOM": {
+   "mean": 6.45
+  },
+  "36|CHUNK_DEV": {
+   "mean": 6.5
+  },
+  "36|MIXED_DEV": {
+   "mean": 7.8
+  },
+  "36|ORACLE": {
+   "mean": 24
+  }
+ },
+ "hypotheses": {
+  "H1_chunk_dev_vs_pair_dev": {
+   "mean_diff": -2.95,
+   "wins": 2,
+   "losses": 16,
+   "n": 18,
+   "sign_p_one_sided": 0.99992752
+  },
+  "H2_chunk_dev_vs_chunk_random": {
+   "mean_diff": 0.45,
+   "wins": 9,
+   "losses": 7,
+   "n": 16,
+   "sign_p_one_sided": 0.40180969
+  },
+  "H3_mixed_vs_best_single": {
+   "mean_diff": -2.95,
+   "wins": 2,
+   "losses": 18,
+   "n": 20,
+   "sign_p_one_sided": null
+  },
+  "H5_representation_vs_selection": {
+   "mean_diff": -2.95,
+   "wins": 2,
+   "losses": 16,
+   "n": 18,
+   "sign_p_one_sided": 0.99992752
+  },
+  "H4_oracle_bound": {
+   "violations": []
+  }
+ },
+ "verdicts": {
+  "H1_chunk_dev_vs_pair_dev": "NOT_SUPPORTED",
+  "H2_chunk_dev_vs_chunk_random": "NOT_SUPPORTED",
+  "H3_mixed_vs_best_single": "NOT_SUPPORTED",
+  "H4_oracle_bound": "SUPPORTED",
+  "H5_representation_vs_selection": "NOT_SUPPORTED"
+ },
+ "rows": 360,
+ "counts": {
+  "rows": 360,
+  "sealed_evaluations": 8640,
+  "caps": [
+   12,
+   24,
+   36
+  ],
+  "arms": 6,
+  "seeds": 20
+ },
+ "limit": "Constructed permutation substrate; equal library size; same team; 0 external attestations."
+}

@@ -1,0 +1,12 @@
+{
+ "schema": "cain42.rsi_rep.manifest.v1",
+ "study": "RSI-REP-1",
+ "files": {
+  "PREREGISTRATION.json": "81fca844a284b5c027c28df845a3fc44b9cef217ff125e6b0433e36ef0c05030",
+  "SALT_COMMITMENT.txt": "c3ead3f3200bbc7a02d0b08b3d7a0c3a7901aac0df23c8eeb99101797e5e95c9",
+  "SALTS.json": "968885426d41c700a393b98dc0b9740bb3dfee8222207257d6b109bd368c99f2",
+  "ROWS.jsonl": "e95b300db59b8647113cfb6522622ac8c339cad6a4a4484bd2535e8b27f0619f",
+  "SUMMARY.json": "b1ad167bdd9b677a679bc0e5a13c1b758a85dab6fbf48b08cf7d0a67fdaa960e",
+  "ANALYSIS.json": "e6ab2d5db46ae42b9b82d5ab7be5179bbeeb025ce44410da440b2ba5380150aa"
+ }
+}

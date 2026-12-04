@@ -1,0 +1,62 @@
+{
+ "schema": "cain42.rsi_rep.prereg.v1",
+ "study": "RSI-REP-1",
+ "title": "Representation at matched library size",
+ "frozen_at": "2026-12-04T14:03:48.833794Z",
+ "salt_commitment": "98c0e72c074020f00760d5bc57cf261ac138872f8496cd939767d277f9a05dab",
+ "design": {
+  "substrate": "6 permutations on 16 points; depth-4 targets",
+  "caps": [
+   12,
+   24,
+   36
+  ],
+  "seeds": 20,
+  "sealed_n": 24,
+  "arms": [
+   "PAIR_RANDOM",
+   "PAIR_DEV",
+   "CHUNK_RANDOM",
+   "CHUNK_DEV",
+   "MIXED_DEV",
+   "ORACLE"
+  ],
+  "rows": 360,
+  "sealed_evaluations": 8640
+ },
+ "hypotheses": {
+  "H1_chunk_dev_vs_pair_dev": {
+   "cap": 24,
+   "sesoi_tasks": 1.0
+  },
+  "H2_chunk_dev_vs_chunk_random": {
+   "cap": 24,
+   "sesoi_tasks": 1.0
+  },
+  "H3_mixed_vs_best_single": {
+   "cap": 24,
+   "sesoi_tasks": 1.0
+  },
+  "H4_oracle_bound": {
+   "cap": "all"
+  },
+  "H5_representation_beats_selection": {
+   "cap": 24,
+   "sesoi_tasks": 1.0
+  }
+ },
+ "falsifiers": {
+  "H1": "CHUNK_DEV <= PAIR_DEV",
+  "H2": "CHUNK_DEV <= CHUNK_RANDOM",
+  "H3": "MIXED_DEV < max(PAIR_DEV,CHUNK_DEV)",
+  "H4": "ORACLE < any",
+  "H5": "(CHUNK_DEV-PAIR_DEV) <= (PAIR_DEV-PAIR_RANDOM)"
+ },
+ "prediction": "representation closes more of the oracle gap than any selector; if not, the ceiling is capacity/data.",
+ "honesty": [
+  "constructed substrate",
+  "deterministic",
+  "same team",
+  "0 external attestations"
+ ]
+}
